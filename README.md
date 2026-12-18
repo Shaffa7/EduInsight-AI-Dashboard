@@ -65,4 +65,6 @@ The project evaluates prediction performance using:
 The goal is to turn student academic data into understandable insights and provide estimated final-grade predictions that can support academic analysis.
 
 **Developed by:** Shaffa Alure
+
+
 **Link:** https://eduinsight-ai-dashboard-mmuyt3rd8uusuqvxtrignw.streamlit.app/
